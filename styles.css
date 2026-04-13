@@ -1,0 +1,11 @@
+* {
+    box-sizing: border-box;
+}
+header{
+    background-color: black;
+    color:white;
+    margin-right: 200px;
+}
+.header_spacing{
+    margin-right: 20px;
+}
